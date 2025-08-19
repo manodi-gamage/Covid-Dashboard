@@ -1,0 +1,11 @@
+# Node dependencies
+node_modules/
+
+# Python virtual environment
+venv/
+
+# Frontend build folder
+frontend/build/
+
+# Log files
+*.log
